@@ -25,11 +25,11 @@ If you fancy seeing more from me then:
 TILs are things that I’ve discovered or picked up along the way. They’re more like notes than full blog posts.
 
 <!-- TIL-POST-LIST:START -->
-- [Keeping all your git worktrees in one folder](https://vladimirzdrazil.com/til/git/git-worktrees-in-one-folder/)
-- [Where are the “killer apps” of AI?](https://vladimirzdrazil.com/til/llm/where-are-the-killer-apps-of-ai/)
-- [Scott Tolinski - What is AI coding doing to us?](https://vladimirzdrazil.com/til/llm/scott-tolinski-what-is-ai-coding-to-us/)
-- [Birgitta Boeckeler - State of play: AI coding assistants - AI Native DevCon June 2026](https://vladimirzdrazil.com/til/llm/2026-07-state-of-coding-tools/)
-- [The social contract of writing](https://vladimirzdrazil.com/til/llm/the-social-contract-of-writing/)
+- [Keeping all your git worktrees in one folder](https://www.vladimirzdrazil.com/til/git/git-worktrees-in-one-folder/)
+- [Where are the “killer apps” of AI?](https://www.vladimirzdrazil.com/til/llm/where-are-the-killer-apps-of-ai/)
+- [Scott Tolinski - What is AI coding doing to us?](https://www.vladimirzdrazil.com/til/llm/scott-tolinski-what-is-ai-coding-to-us/)
+- [Birgitta Boeckeler - State of play: AI coding assistants - AI Native DevCon June 2026](https://www.vladimirzdrazil.com/til/llm/2026-07-state-of-coding-tools/)
+- [The social contract of writing](https://www.vladimirzdrazil.com/til/llm/the-social-contract-of-writing/)
 <!-- TIL-POST-LIST:END -->
 
 [Click here to see more TIL…](https://vladimirzdrazil.com/#more-tils)
